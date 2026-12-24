@@ -1,5 +1,4 @@
 ![banner](./banner.jpg)
+Hello im ### 0xsuk1
 
-### 0xsuk1
-
-Cybersecurity Engineer · TEKUP — bug bounty hunter, time to time.
+Cybersecurity Engineer @TEKUP
