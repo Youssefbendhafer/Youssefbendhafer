@@ -1,4 +1,4 @@
-![banner](./banner.png)
+![banner](banner.png)
 
 ### 0xsuk1
 
