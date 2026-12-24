@@ -1,4 +1,4 @@
-![banner](./banner.jpg)
+![banner](./bannerr.jpg)
 
 Hello im 0xsuk1
 
